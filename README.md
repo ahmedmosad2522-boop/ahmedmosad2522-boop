@@ -24,3 +24,35 @@
   <img src="https://komarev.com/ghpvc/?username=ahmedmosad2522-boop&label=Profile%20Views&color=991b1b&style=flat" alt="Profile Views" />
 
 </div>
+
+
+<br />
+
+---
+
+## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="24" /> About Me
+
+<table border="0" width="100%">
+  <tr>
+    <td width="60%" valign="top">
+
+I'm **Ahmed Mosad**, a passionate **Front-End Developer** focused on building clean, scalable, and responsive web applications using **Angular**, **TypeScript**, and **Tailwind CSS**.
+
+- 🔭 Currently working on **modern Angular web applications** with API integrations
+- 🌱 Always learning & improving in **Full Stack development** and clean architecture
+- 💬 Ask me about **Angular, TypeScript, Tailwind CSS, and JavaScript**
+- ⚡ Fun fact: I love turning complex ideas into smooth, user-friendly interfaces
+
+    </td>
+    <td width="40%" valign="top">
+
+```yaml
+name: Ahmed Mosad
+role: Front-End Developer
+location: Mansoura, Egypt
+stack:
+  - Angular
+  - TypeScript
+  - Tailwind CSS
+  - JavaScript
+focus: Clean UI & Scalable Apps
