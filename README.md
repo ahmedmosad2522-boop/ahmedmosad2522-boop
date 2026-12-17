@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi 👋, I'm Ahmed Mosad
 
-<!--
-**ahmedmosad2522-boop/ahmedmosad2522-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Front-End Developer | Angular & TypeScript
 
-Here are some ideas to get you started:
+I build clean, responsive, and user-friendly web applications using **Angular**, **TypeScript**, **HTML5**, **CSS3**, **JavaScript**, **Tailwind CSS**, and **Bootstrap**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Working on **Angular** applications with RESTful API integration and clean UI architecture
+- 🌱 Continuously improving state management, performance, and front-end best practices
+- 💼 Open to **Front-End Developer** roles and project collaborations
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/ahmed-mosaud-b47987396/) or via Email (`ahmedmosad2522@gmail.com`)
+
+---
+
+### Tech Stack
+
+- **Core & Styling:** HTML5 • CSS3 • JavaScript (ES6+) • TypeScript • Tailwind CSS • Bootstrap
+- **Frameworks & Tools:** Angular • Git • GitHub • VS Code
+
+---
+
+### Featured Projects
+
+- **FreshCart** — E-commerce web application built with Angular and TypeScript featuring authentication, product search/filtering/pagination, cart & wishlist flows, and RESTful API integration.
+- **Wanas** — Social media web application inspired by Facebook with post/comment flows and interactive UI.
